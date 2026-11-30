@@ -24,7 +24,7 @@ jobs:
         uses: android-actions/setup-android@v4
 
       - name: Install Android build packages
-        run: sdkmanager "platforms;android-37" "build-tools;37.0.0" "ndk;27.0.12077973" "cmake;3.22.1"
+        run: sdkmanager "platforms;android-37.0" "build-tools;37.0.0" "ndk;27.0.12077973" "cmake;3.22.1"
 
       - name: Fetch AirPlay receiver source
         run: git clone --recurse-submodules https://github.com/levhakobyan/OpenTV-Cast.git upstream
